@@ -1,0 +1,9 @@
+{
+  "name": "Drama Club Crest",
+  "description": "The official emblem of WIUT Drama Club, struck as a single collectible piece.",
+  "image": "https://raw.githubusercontent.com/sonictimur/nft-meta/master/logo.jpg",
+  "attributes": [
+    { "trait_type": "Subject", "value": "Drama Club Crest" },
+    { "trait_type": "Edition", "value": "1 of 1" }
+  ]
+}
